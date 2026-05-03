@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sri Balaji Life Line Hospital | Your Trusted Rural Healthcare Partner</title>
+    <meta name="description" content="Sri Balaji Life Line Hospital provides top-tier medical care with modern facilities in a rural setting. Dedicated to your health and well-being.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <!-- Leaflet CSS for Map -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+     integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+     crossorigin=""/>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <h1>SB<span>LLH</span></h1>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#location">Location</a></li>
+        </ul>
+        <a href="#location" class="btn-primary nav-btn">Find Us</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="fade-in-up">Sri Balaji Life Line Hospital</h1>
+            <p class="fade-in-up delay-1">Compassionate Care, Closer to Home.</p>
+            <div class="hero-buttons fade-in-up delay-2">
+                <a href="#about" class="btn-primary">Learn More</a>
+                <a href="#location" class="btn-secondary">View on Map</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="about-section section-padding">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2>About Our Hospital</h2>
+                    <div class="heading-underline"></div>
+                    <p>Welcome to <strong>Sri Balaji Life Line Hospital</strong>, a beacon of hope and health for our rural community. We believe that top-tier medical care should be accessible to everyone, regardless of where they live.</p>
+                    <p>Equipped with modern medical facilities, a dedicated team of experienced doctors, and compassionate nursing staff, we are committed to providing comprehensive healthcare services. From emergency care to specialized treatments, our mission is to safeguard the well-being of our community with empathy and excellence.</p>
+                    <ul class="features-list">
+                        <li><span class="icon">✓</span> 24/7 Emergency Services</li>
+                        <li><span class="icon">✓</span> Advanced Diagnostic Center</li>
+                        <li><span class="icon">✓</span> Experienced Medical Professionals</li>
+                        <li><span class="icon">✓</span> Patient-Centric Approach</li>
+                    </ul>
+                </div>
+                <div class="about-image-container">
+                    <img src="assets/images/hero_bg.png" alt="Sri Balaji Life Line Hospital Exterior" class="about-image">
+                    <div class="glass-card stat-card">
+                        <h3>10+</h3>
+                        <p>Years of Excellence</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="location-section section-padding">
+        <div class="container">
+            <div class="section-heading text-center">
+                <h2>Our Location</h2>
+                <div class="heading-underline center"></div>
+                <p>We are conveniently located to serve the surrounding rural areas. Use the map below to find your way to us.</p>
+            </div>
+            
+            <div class="location-grid">
+                <div class="contact-info glass-card">
+                    <h3>Contact Information</h3>
+                    <div class="info-item">
+                        <strong>Address:</strong>
+                        <p>Sri Balaji Life Line Hospital<br>Zamania / Ghazipur Region<br>Uttar Pradesh, India</p>
+                    </div>
+                    <div class="info-item">
+                        <strong>Coordinates:</strong>
+                        <p>25.163970, 83.626523</p>
+                    </div>
+                    <div class="info-item">
+                        <strong>Emergency Helpline:</strong>
+                        <p>+91 (0) 123 456 7890</p>
+                    </div>
+                    <div class="info-item">
+                        <strong>Working Hours:</strong>
+                        <p>Open 24/7</p>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <div id="hospital-map"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container text-center">
+            <p>&copy; 2026 Sri Balaji Life Line Hospital. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+     integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+     crossorigin=""></script>
+    
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
